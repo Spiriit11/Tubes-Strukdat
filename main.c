@@ -1,5 +1,7 @@
 #include "header.h"
 
+printf("Bagus Was Here");
+
 int main()
 {
     ListParent L;
